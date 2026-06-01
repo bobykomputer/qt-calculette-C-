@@ -1,0 +1,8 @@
+*.o
+*.pro.user
+build/
+Makefile
+moc_*
+ui_*
+qrc_*
+*.autosave
